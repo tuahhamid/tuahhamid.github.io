@@ -55,7 +55,7 @@ pagerSize = 6
 
 [[params.glance]]
   label = "Teaches"
-  value = "Scratch · micro:bit robotics"
+  value = "[Scratch](https://scratch.mit.edu/) · [micro:bit robotics](https://makecode.microbit.org/) · [MIT App Inventor](https://appinventor.mit.edu/)"
 
 # Footer and About links
 [[params.social]]
